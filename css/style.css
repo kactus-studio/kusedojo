@@ -43,6 +43,14 @@
 	;
 }
 
+.hero-section .hs-slider .hs-item {
+    min-height: 600px;          /* ou height: 100vh; se quiser tela cheia */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
   .float{
 	position:fixed;
 	width:60px;
